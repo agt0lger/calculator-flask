@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultado</title>
+</head>
+<body>
+
+<h1>Resultado de la Cotización</h1>
+
+<p><strong>Mobile Apps:</strong> {{ ips }}</p>
+<p><strong>Horas estimadas:</strong> {{ horas }}</p>
+<p><strong>Costo:</strong> ${{ "%.2f"|format(costo) }}</p>
+<p><strong>Precio final:</strong> ${{ "%.2f"|format(precio) }}</p>
+
+<br>
+<a href="/mobile">Volver</a>
+
+</body>
+</html>

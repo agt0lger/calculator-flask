@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Administrar Rangos IP</h2>
+
+<form method="post">
+  <table>
+    <thead><tr><th>min</th><th>max</th><th>horas_herramienta</th><th>horas_manual</th></tr></thead>
+    <tbody id="ranges-body">
+      {% for r in ranges %}
+      <tr>
+        <td><input name="min[]" value="{{ r.min }}"></td>
+        <td><input name="max[]" value="{{ r.max }}"></td>
+        <td><input name="horas_herramienta[]" value="{{ r.horas_herramienta }}"></td>
+        <td><input name="horas_manual[]" value="{{ r.horas_manual }}"></td>
+      </tr>
+      {% endfor %}
+      <!-- una fila extra por si quieren -->
+      <tr>
+        <td><input name="min[]" value=""></td>
+        <td><input name="max[]" value=""></td>
+        <td><input name="horas_herramienta[]" value=""></td>
+        <td><input name="horas_manual[]" value=""></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <button type="submit">Guardar Rangos</button>
+</form>
+
+<p>Nota: todos los valores deben ser enteros. Asegúrate de ordenar los rangos por la columna 'min'.</p>
+
+<p><a href="{{ url_for('index') }}">Volver</a></p>
+{% endblock %}

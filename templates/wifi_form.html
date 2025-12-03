@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora Pentest wifi</title>
+</head>
+<body>
+
+<h1>Calculadora de Pentesting Wifi</h1>
+
+<form action="/wifi" method="POST">
+    
+    <label>Número de BSSID/Wifis:</label><br>
+    <input type="number" name="ips" required><br><br>
+
+    <label>Costo por hora (ej: 50):</label><br>
+    <input type="number" name="costo_hora" step="0.01" required><br><br>
+
+    <label>Margen (ej: 0.40 para 40%):</label><br>
+    <input type="number" name="margen" step="0.01" required><br><br>
+
+    <button type="submit">Calcular</button>
+
+</form>
+
+</body>
+</html>
+

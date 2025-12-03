@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultado</title>
+</head>
+<body>
+
+<h1>Resultado de la Cotización</h1>
+
+<p><strong>Total BSSID/Wifis:</strong> {{ ips }}</p>
+<p><strong>Horas estimadas:</strong> {{ horas }}</p>
+<p><strong>Costo:</strong> ${{ "%.2f"|format(costo) }}</p>
+<p><strong>Precio final:</strong> ${{ "%.2f"|format(precio) }}</p>
+
+<br>
+<a href="/wifi">Volver</a>
+
+</body>
+</html>
